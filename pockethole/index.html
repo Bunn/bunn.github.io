@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07050e">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Pocket Hole is a black hole for ads. It blocks ads and trackers in every app and website, right on your iPhone and iPad. No account, no servers, nothing collected.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pocket Hole: Ads fall in. Nothing gets out.">
+  <meta property="og:description" content="A black hole for ads that lives on your iPhone. No account, no servers, nothing collected.">
+  <meta property="og:url" content="https://bunn.dev/pockethole/">
+  <meta property="og:image" content="https://bunn.dev/pockethole/assets/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Pocket Hole: Ads fall in. Nothing gets out.</title>
+  <link rel="canonical" href="https://bunn.dev/pockethole/">
+  <link rel="icon" href="assets/app-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" href="assets/hole.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Pocket Hole home"><img src="assets/app-icon.png" alt="" width="32" height="32"><span>Pocket Hole</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="stage" data-stage>
+        <img class="stage-hole" src="assets/hole.webp" width="2000" height="1286" alt="A glowing black hole with a golden disk of gas swirling around it." fetchpriority="high">
+        <canvas class="stage-ads" aria-hidden="true"></canvas>
+        <p class="stage-hint" aria-hidden="true">Tap space to feed it</p>
+      </div>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">For iPhone and iPad</p>
+        <h1 id="hero-title">Ads fall in.<br><span class="gold">Nothing gets out.</span></h1>
+        <p class="lede">Pocket Hole is a black hole for ads. It swallows ads and trackers before they reach your apps and websites, right on your iPhone. No account, no servers, nothing collected.</p>
+        <div class="hero-actions">
+          <span class="soon"><span class="soon-dot" aria-hidden="true"></span>Coming soon to the App Store</span>
+          <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="swallowed" data-counter hidden><strong data-count>0</strong> <span data-count-label>ads</span> swallowed since you got here</p>
+      </div>
+    </section>
+
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Everything happens on your iPhone.</h2>
+        <p class="section-lede">Before an app can show an ad, it has to look up where the ad lives. Pocket Hole answers that question first, right on your device.</p>
+
+        <div class="flow" role="img" aria-label="Apps on your iPhone ask Pocket Hole, also on your iPhone. Ads and trackers are swallowed there. Everything else is looked up, encrypted, with the DNS provider you choose. There are no Pocket Hole servers.">
+          <div class="device">
+            <span class="device-label">Your iPhone</span>
+            <div class="node">
+              <span class="node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>
+              <span><strong>Apps and websites</strong><small>“Where is ads.example.com?”</small></span>
+            </div>
+            <div class="wire" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="node node-hole">
+              <img src="assets/app-icon.png" alt="" width="40" height="40">
+              <span><strong>Pocket Hole</strong><small>Checks it against the blocklists</small></span>
+            </div>
+            <div class="wire wire-short" aria-hidden="true"><i></i><i></i></div>
+            <div class="node node-swallowed">
+              <span class="node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="4"/></svg></span>
+              <span><strong>Ads and trackers: swallowed</strong><small>They get “nowhere” back and never load</small></span>
+            </div>
+          </div>
+
+          <div class="out" aria-hidden="true">
+            <div class="out-wire"><i></i><i></i><i></i></div>
+            <span class="out-label"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Everything else, encrypted</span>
+          </div>
+
+          <div class="outside">
+            <div class="node">
+              <span class="node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span>
+              <span><strong>Your DNS provider</strong><small>Cloudflare, Quad9 or Google: you pick</small></span>
+            </div>
+            <div class="node node-ghost">
+              <span class="node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M3 21 21 3"/></svg></span>
+              <span><strong>Pocket Hole servers</strong><small>There aren’t any</small></span>
+            </div>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li><strong>It’s not a VPN.</strong> iOS asks to add a VPN configuration because that’s the only way an app can see DNS lookups. Your traffic doesn’t go anywhere new.</li>
+          <li><strong>It only sees lookups.</strong> Not your pages, messages, photos or streams. Those go straight out, exactly as before.</li>
+          <li><strong>Nothing to collect.</strong> No account, no analytics, no servers of ours. Your stats stay on your iPhone.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tour" aria-labelledby="tour-title">
+      <div class="wrap">
+        <p class="eyebrow">A look inside</p>
+        <h2 id="tour-title">A whole universe in your pocket.</h2>
+        <p class="section-lede">The black hole is ray traced live on your iPhone. Ads swirl in, stretch, and vanish over the horizon.</p>
+      </div>
+      <div class="shots" tabindex="0" aria-label="Screenshots, scroll sideways">
+        <figure><img src="assets/home.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Home: You're protected, with 2,038 ads and trackers swallowed in the last day."></figure>
+        <figure><img src="assets/dashboard.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Dashboard: total queries, queries blocked, percent blocked and a 24 hour chart."></figure>
+        <figure><img src="assets/log.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Query log: every lookup with its time and whether it was blocked."></figure>
+        <figure><img src="assets/levels.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Choose your pull: Gentle Pull, Strong Pull or No Escape."></figure>
+        <figure><img src="assets/private.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Private by design: Pocket Hole lives right on your iPhone."></figure>
+      </div>
+    </section>
+
+    <section class="section levels" aria-labelledby="levels-title">
+      <div class="wrap">
+        <p class="eyebrow">Choose your pull</p>
+        <h2 id="levels-title">As strong as you like.</h2>
+        <p class="section-lede">The stronger the pull, the more it blocks, and the more likely a site won’t work. Change it anytime.</p>
+        <div class="level-grid">
+          <article class="level" style="--pull: 1">
+            <div class="orbit" aria-hidden="true"><i></i></div>
+            <h3>Gentle Pull</h3>
+            <p>Blocks the most common ads and trackers. Sites rarely break.</p>
+            <span class="level-count">About 80,000 domains</span>
+          </article>
+          <article class="level level-pick" style="--pull: 2">
+            <span class="tag">Recommended</span>
+            <div class="orbit" aria-hidden="true"><i></i></div>
+            <h3>Strong Pull</h3>
+            <p>Blocks more ads, trackers and scams. A site may break now and then.</p>
+            <span class="level-count">About 175,000 domains</span>
+          </article>
+          <article class="level" style="--pull: 3">
+            <div class="orbit" aria-hidden="true"><i></i></div>
+            <h3>No Escape</h3>
+            <p>Blocks as much as possible. Expect some sites and apps to break.</p>
+            <span class="level-count">About 590,000 domains</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" aria-labelledby="features-title">
+      <div class="wrap">
+        <p class="eyebrow">Made for iOS</p>
+        <h2 id="features-title">Out of the way, until you want it.</h2>
+        <div class="feature-grid">
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="18" height="8" rx="2.5"/></svg></span><h3>Widgets</h3><p>Ads swallowed today on your Home Screen and Lock Screen, with a button to pause.</p></div>
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="8"/><circle cx="12" cy="15" r="3"/></svg></span><h3>Control Center</h3><p>Turn blocking on or off, or pause it, without opening the app.</p></div>
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12c2-5 4-5 6 0s4 5 6 0 3-4 4-2"/></svg></span><h3>Siri and Shortcuts</h3><p>“Pause Pocket Hole.” “How many ads did Pocket Hole block?”</p></div>
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><h3>Something broken?</h3><p>One tap turns it off for 5 minutes, or lets a recently blocked site through.</p></div>
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Dashboard and query log</h3><p>See every lookup, what was blocked and why. All of it stays on your iPhone.</p></div>
+          <div class="feature"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></span><h3>Fresh every week</h3><p>Blocklists update by themselves. Bring your own Pi-hole lists if you have favorites.</p></div>
+        </div>
+
+        <div class="ipad">
+          <div class="ipad-copy">
+            <p class="eyebrow">On iPad</p>
+            <h3>A bigger window into space.</h3>
+            <p>The black hole gets room to breathe, the dashboard spreads out, and ⌘1 to ⌘4 switch tabs.</p>
+          </div>
+          <figure class="ipad-frame"><img src="assets/ipad.webp" width="1032" height="1376" loading="lazy" decoding="async" alt="Pocket Hole on iPad: the black hole above the day's numbers."></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap-narrow">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Good questions.</h2>
+
+        <details open>
+          <summary>Is Pocket Hole a VPN?</summary>
+          <div class="answer">
+            <p>No. iOS only lets an app block ads everywhere through a VPN configuration, so that’s what you’re asked to allow, and why a VPN icon can show in the status bar. But nothing is sent through a remote server. Pocket Hole routes just one thing, your iPhone’s DNS lookups, to a tiny filter that runs inside the app on your device. Everything else goes straight out as usual, and your IP address doesn’t change.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Can anyone see what I do?</summary>
+          <div class="answer">
+            <p>Not us. Pocket Hole has no servers, no account and no analytics, so there’s nothing for anyone to log, sell or leak. Ads and trackers are answered right on your iPhone. Lookups that aren’t blocked go to the DNS provider you choose (Cloudflare, Quad9 or Google) over an encrypted connection, the same kind of lookup your iPhone makes anyway, only more private than the usual unencrypted one.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How does it actually block ads?</summary>
+          <div class="answer">
+            <p>Before an app or website loads anything, it asks “where is this server?”. That’s a DNS lookup. Pocket Hole checks each name against blocklists of known ad and tracker servers. If it’s on a list, the answer is “nowhere”, so the ad never loads. It’s the same idea as a Pi-hole, only it lives in your pocket instead of on your network.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Where do the blocklists come from?</summary>
+          <div class="answer">
+            <p>From well-known open lists, like HaGeZi’s, downloaded straight from where they’re published. They update by themselves every week. You can also add any list that works with Pi-hole, and allow or block single sites yourself.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Will it slow my iPhone down?</summary>
+          <div class="answer">
+            <p>It only handles DNS lookups, which are tiny, not your downloads or videos. The lists are stored compactly, so even half a million entries take a few megabytes. Blocked ads often make pages lighter, too.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Does it block every ad?</summary>
+          <div class="answer">
+            <p>Most, not all. When an app serves ads from the same place as its content (video ads on some streaming sites, for example), blocking the ad would block the content too, so those get through.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>A site or app broke. What now?</summary>
+          <div class="answer">
+            <p>Tap <em>Something broken?</em> on the home screen. You can turn Pocket Hole off for 5 minutes, or let a site it recently blocked through with one tap. If it happens a lot, pick a gentler pull.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Does it work with another VPN or iCloud Private Relay?</summary>
+          <div class="answer">
+            <p>iOS runs one VPN configuration at a time, so Pocket Hole can’t run alongside another VPN. Safari with iCloud Private Relay turned on, and apps that use their own private DNS, skip it.</p>
+          </div>
+        </details>
+
+        <p class="faq-more">Something else? <!--email_off--><a href="mailto:fernando@bunn.dev?subject=Pocket%20Hole">Write to me</a><!--/email_off-->.</p>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap">
+        <img class="closing-icon" src="assets/app-icon.png" alt="" width="96" height="96" loading="lazy">
+        <h2 id="closing-title">Feed the hole.</h2>
+        <p>Pocket Hole is coming soon to the App Store for iPhone and iPad.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 <a href="https://bunn.dev/">Fernando Bunn</a></p>
+      <nav aria-label="Footer navigation"><a href="privacy/">Privacy Policy</a><!--email_off--><a href="mailto:fernando@bunn.dev?subject=Pocket%20Hole">Contact</a><!--/email_off--></nav>
+    </div>
+  </footer>
+</body>
+</html>
